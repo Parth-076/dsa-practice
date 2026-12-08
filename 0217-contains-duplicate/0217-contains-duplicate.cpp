@@ -1,12 +1,12 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-        unordered_set<int> seen;
-        for(int n: nums) {
-            if(seen.count(n)) 
-                return true;
-            seen.insert(n);
-        } 
+        
+        unordered_set<int> check;
+        for (auto x : nums) {
+            if (check.count(x)) return true;
+            check.insert(x);
+        }  
         return false;
     }
 };

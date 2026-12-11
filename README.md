@@ -214,11 +214,13 @@ A collection of LeetCode questions to ace the coding interview!
 | [0367-valid-perfect-square](https://github.com/Parth-076/dsa-practice/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Parth-076/dsa-practice/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/Parth-076/dsa-practice/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Parth-076/dsa-practice/tree/master/0779-k-th-symbol-in-grammar) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Parth-076/dsa-practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Parth-076/dsa-practice/tree/master/0287-find-the-duplicate-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Parth-076/dsa-practice/tree/master/0779-k-th-symbol-in-grammar) |
 ## Counting Sort
 |  |
 | ------- |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0206-reverse-linked-list](https://github.com/Parth-076/dsa-practice/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Parth-076/dsa-practice/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Parth-076/dsa-practice/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Parth-076/dsa-practice/tree/master/0779-k-th-symbol-in-grammar) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |

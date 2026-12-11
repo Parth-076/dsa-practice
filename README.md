@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1137-height-checker](https://github.com/Parth-076/dsa-practice/tree/master/1137-height-checker) |
 | [1231-replace-elements-with-greatest-element-on-right-side](https://github.com/Parth-076/dsa-practice/tree/master/1231-replace-elements-with-greatest-element-on-right-side) |
 | [1510-find-lucky-integer-in-an-array](https://github.com/Parth-076/dsa-practice/tree/master/1510-find-lucky-integer-in-an-array) |
+| [1672-richest-customer-wealth](https://github.com/Parth-076/dsa-practice/tree/master/1672-richest-customer-wealth) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/Parth-076/dsa-practice/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
 | [2085-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/Parth-076/dsa-practice/tree/master/2085-array-with-elements-not-equal-to-average-of-neighbors) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/Parth-076/dsa-practice/tree/master/2231-find-first-palindromic-string-in-the-array) |
@@ -287,4 +288,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Parth-076/dsa-practice/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/Parth-076/dsa-practice/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Parth-076/dsa-practice/tree/master/1757-recyclable-and-low-fat-products) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/Parth-076/dsa-practice/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->

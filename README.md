@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0441-arranging-coins](https://github.com/Parth-076/dsa-practice/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/Parth-076/dsa-practice/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Parth-076/dsa-practice/tree/master/0779-k-th-symbol-in-grammar) |
+| [1492-the-kth-factor-of-n](https://github.com/Parth-076/dsa-practice/tree/master/1492-the-kth-factor-of-n) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -295,4 +296,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Parth-076/dsa-practice/tree/master/1672-richest-customer-wealth) |
+## Number Theory
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Parth-076/dsa-practice/tree/master/1492-the-kth-factor-of-n) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Parth-076/dsa-practice/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->

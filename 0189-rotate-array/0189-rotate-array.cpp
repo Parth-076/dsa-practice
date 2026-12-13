@@ -4,12 +4,8 @@ public:
         int n = nums.size();
         k = k % n;
         reverse(nums.begin() , nums.end());
+        reverse(nums.begin(), nums.begin() + k);
+        reverse (nums.begin() + k , nums.end());
 
-        for (int i = 0, j = k-1; i < j; i++,j--) {
-            swap (nums[i],nums[j]);
-        }
-        for (int i = k, j = n-1; i < j; i++,j--) {
-            swap (nums[i],nums[j]);
-        }
     }
 };

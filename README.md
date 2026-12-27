@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0014-longest-common-prefix](https://github.com/Parth-076/dsa-practice/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Parth-076/dsa-practice/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Parth-076/dsa-practice/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/Parth-076/dsa-practice/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Parth-076/dsa-practice/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Parth-076/dsa-practice/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Parth-076/dsa-practice/tree/master/0242-valid-anagram) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Parth-076/dsa-practice/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/Parth-076/dsa-practice/tree/master/0682-baseball-game) |
 | [0874-backspace-string-compare](https://github.com/Parth-076/dsa-practice/tree/master/0874-backspace-string-compare) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Parth-076/dsa-practice/tree/master/2073-time-needed-to-buy-tickets) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Parth-076/dsa-practice/tree/master/0002-add-two-numbers) |
+| [0067-add-binary](https://github.com/Parth-076/dsa-practice/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Parth-076/dsa-practice/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Parth-076/dsa-practice/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Parth-076/dsa-practice/tree/master/0268-missing-number) |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Parth-076/dsa-practice/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/Parth-076/dsa-practice/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Parth-076/dsa-practice/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/Parth-076/dsa-practice/tree/master/0268-missing-number) |
